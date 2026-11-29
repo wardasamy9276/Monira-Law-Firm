@@ -4,24 +4,39 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "@/app/context/LanguageContext";
 
-const stats = [
+const highlights = [
   {
     valueAr: "+22",
     valueEn: "22+",
-    labelAr: "عامًا من الخبرة القانونية",
-    labelEn: "Years of Legal Experience",
+    labelAr: "عامًا في الجهات الحكومية التشريعية والقانونية",
+    labelEn: "Years in Legislative & Legal Gov. Entities",
   },
   {
-    valueAr: "+1500",
-    valueEn: "1,500+",
-    labelAr: "قضية واستشارة قانونية",
-    labelEn: "Cases & Consultations",
+    valueAr: "أبوظبي",
+    valueEn: "Abu Dhabi",
+    labelAr: "مؤسسة قانونية بارزة في القضايا الجزائية والشركات",
+    labelEn: "Renowned Firm in Criminal & Corporate Law",
   },
   {
-    valueAr: "100%",
-    valueEn: "100%",
-    labelAr: "التزام بالسرية والنزاهة",
-    labelEn: "Commitment to Integrity",
+    valueAr: "ريادة",
+    valueEn: "Awarded",
+    labelAr: "جائزة الإمارات للريادة في سوق العمل",
+    labelEn: "Emirates Labor Market Pioneer Award",
+  },
+];
+
+const credentials = [
+  {
+    ar: "حاصلة على بكالوريوس القانون، ومترافعة تتحدث بلسان محامي النقض منذ اللحظة الأولى لنظر القضية.",
+    en: "Holder of a Bachelor of Laws, pleading with the precision of a cassation lawyer from day one.",
+  },
+  {
+    ar: "شخصية قيادية عملية صاحبة بصمة مؤثرة في قطاع الأعمال والمجتمع المدني والمؤتمرات واللقاءات الميدانية.",
+    en: "A practical leader with a clear footprint in business, civil society, conferences, and field forums.",
+  },
+  {
+    ar: "مشاركات دولية في القمة العالمية لرئيسات البرلمانات وقمة البرلمانات الإسلامية، وبرامج استشراف المستقبل والابتكار الحكومي.",
+    en: "Participant in Global & Islamic Parliamentary Summits, trained in future foresight and government innovation.",
   },
 ];
 
@@ -48,17 +63,31 @@ export default function AboutSection() {
 
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl border border-[#E5BF78]/40 bg-[#0B1425] shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
                 <Image
-                  src="/assets/img/Untitled4.jpg"
+                  src="/assets/img/Untitled.jpg"
                   alt={
                     isArabic
-                      ? "مكتب المحامية منيرة عبد الله"
-                      : "Counselor Monira Law Firm"
+                      ? "مكتب المحامية منيرة عبد الله سبت الحمادي"
+                      : "Monira Abdullah Sabt Al Hammadi Law Firm"
                   }
                   fill
                   sizes="(max-width: 1024px) 100vw, 460px"
                   className="object-cover object-top transition-transform duration-700 hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#050914]/75 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#050914]/85 via-transparent to-transparent" />
+
+                {/* شارة تعريفية أسفل الصورة */}
+                <div className="absolute bottom-4 inset-x-4 rounded-xl border border-[#E5BF78]/35 bg-[#070D1B]/85 px-4 py-3 backdrop-blur-md">
+                  <p className="text-xs font-semibold text-[#E5BF78]">
+                    {isArabic
+                      ? "المحامية والمستشارة القانونية"
+                      : "Advocate & Legal Consultant"}
+                  </p>
+                  <p className="mt-0.5 text-sm font-bold text-white sm:text-base">
+                    {isArabic
+                      ? "منيرة عبد الله سبت الحمادي"
+                      : "Monira Abdullah Sabt Al Hammadi"}
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -68,39 +97,43 @@ export default function AboutSection() {
             <div className="mb-4 flex items-center gap-3">
               <span className="h-[2px] w-12 bg-[#E5BF78]" />
               <span className="text-xs font-semibold tracking-[2px] text-[#E5BF78] sm:text-sm">
-                {isArabic ? "من نحن" : "ABOUT THE FIRM"}
+                {isArabic ? "من نحن • نبذة عن المؤسسة" : "ABOUT THE FIRM"}
               </span>
             </div>
 
             <h2 className="mb-6 text-3xl font-extrabold leading-[1.3] text-white sm:text-4xl lg:text-5xl">
               {isArabic ? (
                 <>
-                  رؤية قانونية راسخة لحماية{" "}
-                  <span className="text-[#E5BF78]">حقوقكم ومصالحكم</span>
+                  مؤسسة قانونية رائدة في{" "}
+                  <span className="text-[#E5BF78]">إمارة أبوظبي</span>
                 </>
               ) : (
                 <>
-                  Firm Legal Vision Protecting{" "}
-                  <span className="text-[#E5BF78]">Your Rights & Interests</span>
+                  A Leading Legal Institution in{" "}
+                  <span className="text-[#E5BF78]">Abu Dhabi</span>
                 </>
               )}
             </h2>
 
-            <p className="mb-5 text-base leading-[1.9] text-white/85 sm:text-lg">
+            <p className="mb-5 text-base leading-[1.9] text-white/90 sm:text-lg">
               {isArabic
-                ? "يحرص مكتب المحامية منيرة عبد الله على تقديم تمثيل قانوني واستشارات دقيقة تجمع بين العمق التشريعي، والخبرة العملية الممتدة، والالتزام الكامل بأخلاقيات المهنة وسرية معلومات الموكلين."
-                : "Monira Law Firm delivers precise legal representation and counsel combining legislative depth, extensive practical experience, and strict adherence to professional ethics and client confidentiality."}
+                ? "يقود مكتب المحامية منيرة عبد الله سبت الحمادي مسيرة قانونية تمتد لاثنين وعشرين عامًا من العمل في الجهات الحكومية التشريعية والقانونية، ويُعد من أبرز المؤسسات القانونية ذات السمعة المرموقة في إمارة أبوظبي بفضل ما حققه من نجاحات نوعية في القضايا الجزائية وقضايا الأموال والشركات."
+                : "Monira Abdullah Sabt Al Hammadi Law Firm builds on 22 years of experience across legislative and legal government entities, standing among Abu Dhabi's most reputable legal institutions with landmark achievements in criminal, financial, and corporate cases."}
             </p>
 
-            <p className="mb-9 text-base leading-[1.9] text-white/75 sm:text-lg">
-              {isArabic
-                ? "نعمل على دراسة كل ملف بعناية فائقة وصياغة استراتيجيات قانونية واضحة تناسب الأفراد والشركات في مختلف مراحل النزاع والتعاقد."
-                : "We examine every case with thorough care and craft clear legal strategies tailored for individuals and businesses across contracts and disputes."}
-            </p>
+            {/* نقاط الخبرة والاعتمادات */}
+            <ul className="mb-8 space-y-3 text-sm leading-relaxed text-white/80 sm:text-base">
+              {credentials.map((item) => (
+                <li key={item.en} className="flex items-start gap-3">
+                  <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-[#E5BF78]" />
+                  <span>{isArabic ? item.ar : item.en}</span>
+                </li>
+              ))}
+            </ul>
 
-            {/* إحصائيات سريعة */}
+            {/* بطاقات أبرز المرتكزات */}
             <div className="mb-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
-              {stats.map((item) => (
+              {highlights.map((item) => (
                 <div
                   key={item.labelEn}
                   className="rounded-xl border border-[#A98752]/30 bg-[#0B1425]/80 p-5 backdrop-blur-sm transition-colors duration-300 hover:border-[#E5BF78]/60"
@@ -115,15 +148,15 @@ export default function AboutSection() {
               ))}
             </div>
 
-            {/* أزرار الإجراء */}
+            {/* أزرار الإجراء المتساوية */}
             <div className="flex flex-wrap items-center gap-4">
               <Link
                 href="/about"
-                className="group inline-flex items-center gap-3 rounded-xl border border-[#E5BF78] bg-[#E5BF78] px-7 py-3.5 text-sm font-bold text-[#070D1B] transition-all duration-300 hover:bg-transparent hover:text-[#E5BF78] sm:text-base"
+                className="group inline-flex min-w-[220px] items-center justify-center gap-3 rounded-full border border-[#E5BF78] bg-[#E5BF78] px-6 py-4 text-sm font-bold text-[#070D1B] transition-all duration-300 hover:bg-transparent hover:text-[#E5BF78] sm:min-w-[240px] sm:px-7 sm:text-base"
               >
-                <span>{isArabic ? "المزيد عن المكتب" : "More About Us"}</span>
+                <span>{isArabic ? "المزيد عن المسيرة" : "More About Us"}</span>
                 <span
-                  className={`text-lg transition-transform duration-300 ${
+                  className={`text-lg leading-none transition-transform duration-300 ${
                     isArabic
                       ? "group-hover:-translate-x-1"
                       : "group-hover:translate-x-1"
@@ -135,9 +168,9 @@ export default function AboutSection() {
 
               <Link
                 href="/services"
-                className="inline-flex items-center justify-center rounded-xl border border-white/35 bg-[#0B1425]/60 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:text-base"
+                className="inline-flex min-w-[220px] items-center justify-center rounded-full border border-white/35 bg-[#0B1425]/60 px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:min-w-[240px] sm:px-7 sm:text-base"
               >
-                {isArabic ? "استعرض الخدمات" : "Explore Services"}
+                <span>{isArabic ? "استعرض الخدمات" : "Explore Services"}</span>
               </Link>
             </div>
           </div>

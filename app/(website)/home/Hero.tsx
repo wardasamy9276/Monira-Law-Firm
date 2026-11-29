@@ -10,69 +10,69 @@ const slides = [
   {
     image: "/assets/img/image.png",
     ar: {
-      label: "مكتب منيرة للمحاماة والاستشارات القانونية",
-      title: "حماية الحقوق وصناعة العدالة",
-      highlight: "العدالة",
+      label: "التعريف والخبرة التشريعية والقانونية • 22 عامًا",
+      title: "حاصلة على بكالوريوس القانون",
+      highlight: "القانون",
       description:
-        "نقدم حلولًا قانونية متكاملة تستند إلى الخبرة والمعرفة والدقة في التعامل مع مختلف القضايا.",
+        "أنا المحامية منيرة عبد الله سبت الحمادي؛ أمتلك خبرة تمتد لاثنين وعشرين عامًا من العمل في جهات حكومية تشريعية وقانونية، وأقود مؤسسة قانونية مرموقة في إمارة أبوظبي ذات بصمة مؤثرة في المجتمع والأعمال.",
     },
     en: {
-      label: "MONIRA LAW FIRM",
-      title: "Protecting Rights and Building Justice",
-      highlight: "Justice",
+      label: "LEGISLATIVE & LEGAL EXPERTISE • 22 YEARS",
+      title: "Holder of a Bachelor of Laws",
+      highlight: "Laws",
       description:
-        "We provide comprehensive legal solutions based on experience, knowledge, and precision.",
+        "I am Lawyer Monira Abdullah Sabt Al Hammadi, bringing 22 years of experience across legislative and legal government entities, leading a reputable legal firm in Abu Dhabi with a strong impact in business and civil society.",
     },
   },
   {
     image: "/assets/imge/Gemini_Generated_Image_io9feeio9feeio9f.jpg",
     ar: {
-      label: "خبرة قانونية تمتد لأكثر من 22 عامًا",
-      title: "خبرة قانونية تصنع الفارق",
-      highlight: "الفارق",
+      label: "الترافع وقضايا النقض والتمييز",
+      title: "أترافع بلسان محامي النقض",
+      highlight: "النقض",
       description:
-        "خبرة ممتدة في المجالات التشريعية والقانونية لخدمة عملائنا وحماية مصالحهم.",
+        "مترافعة متمرسة أتحدث بلسان محامي النقض منذ اللحظة الأولى لنظر القضية، مع سجل حافل من النجاحات في القضايا الجزائية الكبرى، وقضايا الأموال والشركات، والمدنية والأسرة، وطعون النقض والتمييز وتنفيذ الأحكام.",
     },
     en: {
-      label: "OVER 22 YEARS OF EXPERIENCE",
-      title: "Legal Experience That Makes a Difference",
-      highlight: "Difference",
+      label: "PLEADING & CASSATION APPEALS",
+      title: "Pleading With Cassation Precision",
+      highlight: "Cassation",
       description:
-        "Extensive experience in legislative and legal fields to protect our clients' interests.",
+        "An accomplished litigator pleading with the rigor of a cassation lawyer from day one, with proven success in major criminal cases, financial and corporate disputes, civil and family matters, appeals, and enforcement.",
     },
   },
   {
     image: "/assets/img/image.png",
     ar: {
-      label: "الثقة والنزاهة المهنية",
-      title: "ثقة راسخة وحلول قانونية",
-      highlight: "ثقة",
+      label: "القيادة والريادة والمشاركات الدولية",
+      title: "جائزة الإمارات للريادة في سوق العمل",
+      highlight: "الريادة",
       description:
-        "نؤمن بأن الثقة والنزاهة والاحترافية هي أساس العلاقة الناجحة بين المحامي وموكله.",
+        "شخصية قيادية عملية حائزة على جائزة الإمارات للريادة في سوق العمل، شاركت في القمة العالمية لرئيسات البرلمانات وقمة البرلمانات الإسلامية، وصقلت مسيرتي ببرامج استشراف المستقبل، الابتكار الحكومي، والتخطيط الفعال.",
     },
     en: {
-      label: "TRUST AND PROFESSIONAL INTEGRITY",
-      title: "Trusted Legal Solutions",
-      highlight: "Trusted",
+      label: "LEADERSHIP, EXCELLENCE & GLOBAL FORUMS",
+      title: "Emirates Labor Market Pioneer Award",
+      highlight: "Pioneer",
       description:
-        "We believe trust, integrity, and professionalism are the foundation of every successful legal relationship.",
+        "A practical leader honored with the Emirates Labor Market Pioneer Award, participant in global and Islamic parliamentary summits, and trained in foresight, government innovation, effective planning, and communication.",
     },
   },
   {
     image: "/assets/imge/image.png",
     ar: {
-      label: "نحن هنا للدفاع عن حقوقكم",
-      title: "نحو مستقبل أكثر أمانًا",
-      highlight: "أمانًا",
+      label: "الاستشارات والعقود والعمل المؤسسي",
+      title: "حلول قانونية متكاملة وموثوقة",
+      highlight: "متكاملة",
       description:
-        "نضع خبرتنا القانونية في خدمتكم، ونعمل على تقديم الدعم القانوني بكل مسؤولية واهتمام.",
+        "أقدم الاستشارات القانونية وصياغة العقود التجارية والمدنية بروح العمل الجماعي والإيجابية، عبر مؤتمرات وبرامج تدريبية ولقاءات ميدانية تضع الخبرة والنزاهة في خدمة حماية حقوق موكلينا.",
     },
     en: {
-      label: "WE ARE HERE TO PROTECT YOUR RIGHTS",
-      title: "Towards a More Secure Future",
-      highlight: "Secure",
+      label: "CONSULTANCY, CONTRACTS & INSTITUTIONAL WORK",
+      title: "Comprehensive Legal Solutions",
+      highlight: "Comprehensive",
       description:
-        "We put our legal expertise at your service, providing dedicated and responsible legal support.",
+        "I deliver legal consultancy and commercial and civil contracts through teamwork, positivity, conferences, and training programs, putting seasoned expertise and integrity at the service of protecting clients' rights.",
     },
   },
 ];
@@ -219,7 +219,7 @@ export default function Hero() {
 
               <div className="relative h-full w-full overflow-hidden rounded-full bg-[#0A1224]">
                 <Image
-                  src="/assets/img/Untitled4.jpg"
+                  src="/assets/img/Untitled1.jpg"
                   alt={isArabic ? "المستشارة منيرة" : "Counselor Monira"}
                   fill
                   priority
@@ -242,7 +242,9 @@ export default function Hero() {
                 {isArabic ? "أهلاً بكم في" : "WELCOME TO"}
               </p>
               <h2 className="text-2xl font-extrabold text-white sm:text-4xl md:text-5xl">
-                {isArabic ? "مكتب منيرة للمحاماة" : "Monira Law Firm"}
+                {isArabic
+                  ? "مكتب الأستاذة المحامية منيرة عبد الله سبت الحمادي"
+                  : "Monira Abdullah Sabt Al Hammadi Law Firm"}
               </h2>
             </div>
 
@@ -306,9 +308,35 @@ export default function Hero() {
       <div className="relative z-[4] flex min-h-[800px] h-full items-center justify-center text-center">
         <div className="mx-auto w-full max-w-[1150px] px-6 sm:px-10 lg:px-16">
           <div className="flex flex-col items-center">
-            {/* Label */}
+            {/* تايتل ثابت لا يتحرك باسم المكتب والمحامية */}
+            <div className="mb-5 flex flex-col items-center">
+              {/* <span className="mb-2.5 rounded-full border border-[#E5BF78]/40 bg-[#070D1B]/70 px-4 py-1 text-xs font-bold tracking-wide text-[#E5BF78] sm:text-sm">
+                {isArabic
+                  ? "مكتب الأستاذة المحامية والمستشارة القانونية"
+                  : "ATTORNEY AT LAW & LEGAL CONSULTANCY OFFICE"}
+              </span> */}
+              <h1 className="text-2xl font-extrabold leading-snug text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.95)] sm:text-3xl md:text-4xl lg:text-[44px]">
+                {isArabic ? (
+                  <>
+                   مكتب الأستاذة المحامية{" "}
+                    <span className="text-[#E5BF78]">
+                      منيرة عبد الله سبت  
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    Advocate{" "}
+                    <span className="text-[#E5BF78]">
+                      Monira Abdullah Sabt Al Hammadi
+                    </span>
+                  </>
+                )}
+              </h1>
+            </div>
+
+            {/* Label المتحرك */}
             <div
-              className={`mb-6 flex flex-col items-center gap-3 transition-all duration-700 ease-out ${
+              className={`mb-5 flex flex-col items-center gap-2.5 transition-all duration-700 ease-out ${
                 isLeaving
                   ? "opacity-0 -translate-y-4"
                   : "opacity-100 translate-y-0 delay-100"
@@ -320,17 +348,17 @@ export default function Hero() {
               </p>
             </div>
 
-            {/* Typewriter Title */}
+            {/* Typewriter Title المتحرك */}
             <div
-              className={`mb-7 w-full transition-all duration-700 ease-out ${
+              className={`mb-6 w-full transition-all duration-700 ease-out ${
                 isLeaving
                   ? "opacity-0 translate-y-4"
                   : "opacity-100 translate-y-0 delay-200"
               }`}
             >
-              <h1
+              <h2
                 key={`title-tw-${activeSlide}-${language}`}
-                className="text-4xl font-extrabold leading-[1.32] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)] sm:text-5xl md:text-6xl lg:text-[72px]"
+                className="text-3xl font-extrabold leading-[1.32] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)] sm:text-4xl md:text-5xl lg:text-[60px]"
               >
                 <Typewriter
                   options={{
@@ -341,12 +369,12 @@ export default function Hero() {
                     deleteSpeed: 40,
                   }}
                 />
-              </h1>
+              </h2>
             </div>
 
-            {/* Description Paragraph */}
+            {/* Description Paragraph المتحرك */}
             <p
-              className={`mb-10 max-w-[820px] text-lg font-normal leading-[1.85] text-white/95 drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] transition-all duration-700 ease-out sm:text-xl md:text-2xl ${
+              className={`mb-10 max-w-[840px] text-base font-normal leading-[1.85] text-white/95 drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] transition-all duration-700 ease-out sm:text-lg md:text-xl ${
                 isLeaving
                   ? "opacity-0 translate-y-6"
                   : "opacity-100 translate-y-0 delay-300"
@@ -356,18 +384,17 @@ export default function Hero() {
             </p>
 
             {/* Centered Buttons */}
-            <div className="flex flex-wrap items-center justify-center gap-5">
+            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-4 rounded-4xl
-                 border-[#E5BF78] bg-[#E5BF78] px-7 py-4 text-base font-bold text-[#070D1B]
-                  shadow-[0_8px_25px_rgba(229,191,120,0.25)] transition-all duration-300
-                   hover:bg-[#070D1B]/90 hover:text-[#E5BF78] sm:text-lg"
+                className="group inline-flex min-w-[230px] items-center justify-center gap-3 rounded-full border border-[#E5BF78] bg-[#E5BF78] px-6 py-4 text-sm font-bold text-[#070D1B] shadow-[0_8px_25px_rgba(229,191,120,0.25)] transition-all duration-300 hover:bg-[#070D1B]/90 hover:text-[#E5BF78] sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
               >
-                {isArabic ? "احجز استشارتك القانونية" : "Book a Consultation"}
+                <span>
+                  {isArabic ? "احجز استشارتك القانونية" : "Book a Consultation"}
+                </span>
 
                 <span
-                  className={`text-xl transition-transform duration-300 ${
+                  className={`text-lg leading-none transition-transform duration-300 ${
                     isArabic
                       ? "group-hover:-translate-x-1.5"
                       : "group-hover:translate-x-1.5"
@@ -377,14 +404,12 @@ export default function Hero() {
                 </span>
               </Link>
 
-         <Link
-  href="/about"
-  className="inline-flex items-center justify-center gap-2.5 rounded-4xl border border-white/45
-   bg-[#070D1B]/55px-6 py-4 text-sm font-semibold text-white transition-all 
-   duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:px-7 sm:py-4.5 sm:text-base"
->
-  {isArabic ? "تعرف علينا" : "Discover More"}
-</Link>
+              <Link
+                href="/about"
+                className="inline-flex min-w-[230px] items-center justify-center gap-2.5 rounded-full border border-white/45 bg-[#070D1B]/55 px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
+              >
+                <span>{isArabic ? "تعرف علينا" : "Discover More"}</span>
+              </Link>
             </div>
 
             {/* Centered Slide Indicators */}

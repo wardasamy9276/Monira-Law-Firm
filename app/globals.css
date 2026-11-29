@@ -1,31 +1,11 @@
 @import "tailwindcss";
 
-
-
-@keyframes site-shake-test {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) rotate(0deg);
-  }
-  15% {
-    transform: translate3d(-16px, 8px, 0) rotate(-1.8deg);
-  }
-  30% {
-    transform: translate3d(16px, -8px, 0) rotate(1.8deg);
-  }
-  45% {
-    transform: translate3d(-14px, -6px, 0) rotate(-1.4deg);
-  }
-  60% {
-    transform: translate3d(14px, 6px, 0) rotate(1.4deg);
-  }
-  75% {
-    transform: translate3d(-9px, 4px, 0) rotate(-0.8deg);
-  }
-  90% {
-    transform: translate3d(6px, -3px, 0) rotate(0.5deg);
-  }
+@theme inline {
+  --font-serif: var(--font-playfair), var(--font-ruqaa), serif;
+  --font-sans: var(--font-tajawal), system-ui, sans-serif;
 }
 
-.animate-site-shake {
-  animation: site-shake-test 0.9s ease-in-out both !important;
+body {
+  font-size: 15px;
+  font-weight: 200;
 }

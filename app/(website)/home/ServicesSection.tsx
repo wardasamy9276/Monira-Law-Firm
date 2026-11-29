@@ -1,193 +1,116 @@
 "use client";
 
 import Link from "next/link";
+import {
+  Scale,
+  Gavel,
+  Shield,
+  Building2,
+  FileText,
+  ScrollText,
+  ClipboardCheck,
+} from "lucide-react";
 import { useLanguage } from "@/app/context/LanguageContext";
 
 const services = [
   {
     number: "01",
     ar: {
-      title: "الترافع والتمثيل القضائي",
+      title: "الاستشارات القانونية",
       description:
-        "تمثيل قانوني احترافي أمام جميع المحاكم والجهات القضائية بمختلف درجاتها، مع إعداد المذكرات والدفوع القانونية بدقة عالية.",
+        "تقديم استشارات قانونية متخصصة ودقيقة للأفراد والشركات مبنية على خبرة تشريعية وقانونية تمتد لـ 22 عامًا لضمان سلامة القرارات والخطوات القانونية.",
     },
     en: {
-      title: "Litigation & Court Representation",
+      title: "Legal Consultations",
       description:
-        "Professional legal representation before all courts and judicial bodies, supported by meticulously drafted legal briefs and defenses.",
+        "Specialized and precise legal counsel for individuals and corporations grounded in 22 years of legislative and legal expertise to safeguard decisions.",
     },
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="m14 13-7.5 7.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L11 10" />
-        <path d="m16 16 6-6" />
-        <path d="m8 8 6-6" />
-        <path d="m9 7 8 8" />
-        <path d="m21 11-8-8" />
-      </svg>
-    ),
+    icon: <Scale className="h-7 w-7" strokeWidth={1.6} />,
   },
   {
     number: "02",
     ar: {
-      title: "الاستشارات القانونية المتخصصة",
+      title: "القضايا الجنائية الكبرى",
       description:
-        "تقديم استشارات قانونية مكتوبة وشفهية مبنية على دراسة متعمقة للأنظمة والتشريعات لمساعدة الأفراد والشركات في اتخاذ قرارات آمنة.",
+        "دفاع جنائي متمرس وترافع احترافي في القضايا الجزائية الكبرى أمام مختلف درجات المحاكم، مع سجل حافل بالنجاحات في إمارة أبوظبي.",
     },
     en: {
-      title: "Specialized Legal Consultancy",
+      title: "Major Criminal Cases",
       description:
-        "Comprehensive written and oral legal opinions grounded in deep legislative analysis to guide individuals and businesses safely.",
+        "Seasoned criminal defense and courtroom advocacy in major penal cases across all court levels, backed by a proven track record in Abu Dhabi.",
     },
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="M12 3v18" />
-        <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
-        <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
-        <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
-        <path d="M7 21h10" />
-      </svg>
-    ),
+    icon: <Gavel className="h-7 w-7" strokeWidth={1.6} />,
   },
   {
     number: "03",
     ar: {
-      title: "صياغة ومراجعة العقود",
+      title: "القضايا المدنية وقضايا الأسرة",
       description:
-        "إعداد وصياغة ومراجعة كافة أنواع العقود التجارية والمدنية وعقود الشراكة والاستثمار بما يضمن حماية كاملة لحقوق جميع الأطراف.",
+        "تمثيل قانوني شامل في المنازعات المدنية وقضايا الأسرة والأحوال الشخصية بأعلى درجات الخصوصية والحكمة القانونية لحماية الحقوق.",
     },
     en: {
-      title: "Contract Drafting & Review",
+      title: "Civil & Family Cases",
       description:
-        "Drafting and reviewing commercial, civil, partnership, and investment agreements to safeguard your rights and prevent future disputes.",
+        "Comprehensive legal representation in civil disputes and family matters handled with utmost confidentiality, sensitivity, and legal precision.",
     },
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
-        <polyline points="14 2 14 8 20 8" />
-        <line x1="8" y1="13" x2="16" y2="13" />
-        <line x1="8" y1="17" x2="13" y2="17" />
-      </svg>
-    ),
+    icon: <Shield className="h-7 w-7" strokeWidth={1.6} />,
   },
   {
     number: "04",
     ar: {
-      title: "قانون الشركات والأعمال",
+      title: "قضايا الأموال والشركات",
       description:
-        "تأسيس الشركات، حوكمة الأعمال، صياغة اللوائح الداخلية، ومتابعة كافة الإجراءات القانونية والتنظيمية للمؤسسات.",
+        "إدارة والترافع في قضايا الأموال والمنازعات التجارية والشركات وحماية المصالح الاستثمارية والمؤسسية بأعلى مستويات الكفاءة.",
     },
     en: {
-      title: "Corporate & Business Law",
+      title: "Financial & Corporate Disputes",
       description:
-        "Company formation, corporate governance, internal regulations, and ongoing legal compliance for enterprises and startups.",
+        "Handling and litigating financial claims, commercial conflicts, and corporate disputes to protect institutional and investment interests.",
     },
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <rect x="4" y="2" width="16" height="20" rx="2" ry="2" />
-        <path d="M9 22v-4h6v4" />
-        <path d="M8 6h.01" />
-        <path d="M16 6h.01" />
-        <path d="M12 6h.01" />
-        <path d="M12 10h.01" />
-        <path d="M12 14h.01" />
-        <path d="M16 10h.01" />
-        <path d="M16 14h.01" />
-        <path d="M8 10h.01" />
-        <path d="M8 14h.01" />
-      </svg>
-    ),
+    icon: <Building2 className="h-7 w-7" strokeWidth={1.6} />,
   },
   {
     number: "05",
     ar: {
-      title: "قضايا الأحوال الشخصية والتركات",
+      title: "العقود التجارية والمدنية",
       description:
-        "التعامل بسرية تامة وحكمة قانونية مع قضايا الأسرة والوصايا وتصفية التركات وقسمة الأموال وفق الأنظمة المعتمدة.",
+        "صياغة ومراجعة وتدقيق كافة العقود التجارية والمدنية والاتفاقيات بما يحفظ حقوق الأطراف ويمنع نشوء النزاعات المستقبلية.",
     },
     en: {
-      title: "Family Law & Estate Settlement",
+      title: "Commercial & Civil Contracts",
       description:
-        "Handling family matters, wills, and estate distribution with utmost discretion, sensitivity, and strict legal precision.",
+        "Drafting, reviewing, and auditing all commercial and civil contracts and agreements to secure party rights and prevent future disputes.",
     },
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-      </svg>
-    ),
+    icon: <FileText className="h-7 w-7" strokeWidth={1.6} />,
   },
   {
     number: "06",
     ar: {
-      title: "التحكيم وتسوية النزاعات",
+      title: "طعون النقض والتمييز",
       description:
-        "إدارة المفاوضات والوساطة والتحكيم التجاري والمدني للوصول إلى تسويات عادلة وسريعة تحفظ الوقت والموارد.",
+        "إعداد وصياغة صحف الطعون أمام محاكم النقض والتمييز برؤية قانونية معمّقة تتحدث بلسان محامي النقض منذ اللحظة الأولى لنظر القضية.",
     },
     en: {
-      title: "Arbitration & Dispute Resolution",
+      title: "Cassation & Appeal Petitions",
       description:
-        "Leading negotiations, mediation, and commercial arbitration to achieve fair, timely settlements while preserving business relationships.",
+        "Drafting and arguing petitions before Cassation Courts with deep legal rigor, pleading with cassation-level precision from day one.",
     },
-    icon: (
-      <svg
-        width="28"
-        height="28"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="1.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <circle cx="12" cy="12" r="10" />
-        <path d="m9 12 2 2 4-4" />
-      </svg>
-    ),
+    icon: <ScrollText className="h-7 w-7" strokeWidth={1.6} />,
   },
+  // {
+  //   number: "07",
+  //   ar: {
+  //     title: "تنفيذ الأحكام",
+  //     description:
+  //       "متابعة إجراءات تنفيذ الأحكام والسندات التنفيذية بكفاءة وسرعة لضمان استيفاء الحقوق المحكوم بها على أرض الواقع.",
+  //   },
+  //   en: {
+  //     title: "Judgment Enforcement",
+  //     description:
+  //       "Managing and following up on court judgment and writ enforcement procedures efficiently to ensure full recovery of adjudicated rights.",
+  //   },
+  //   icon: <ClipboardCheck className="h-7 w-7" strokeWidth={1.6} />,
+  // },
 ];
 
 export default function ServicesSection() {
@@ -206,11 +129,11 @@ export default function ServicesSection() {
 
       <div className="relative z-10 mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-16">
         {/* رأس السيكشن */}
-        <div className="mx-auto mb-14 max-w-[780px] text-center">
+        <div className="mx-auto mb-14 max-w-[820px] text-center">
           <div className="mb-4 flex items-center justify-center gap-3">
             <span className="h-[2px] w-10 bg-gradient-to-r from-transparent to-[#E5BF78]" />
             <span className="text-xs font-semibold tracking-[2px] text-[#E5BF78] sm:text-sm">
-              {isArabic ? "مجالات الممارسة" : "PRACTICE AREAS"}
+              {isArabic ? "مجالات الممارسة والخدمات" : "PRACTICE AREAS & SERVICES"}
             </span>
             <span className="h-[2px] w-10 bg-gradient-to-l from-transparent to-[#E5BF78]" />
           </div>
@@ -218,19 +141,21 @@ export default function ServicesSection() {
           <h2 className="mb-5 text-3xl font-extrabold leading-[1.32] text-white sm:text-4xl lg:text-5xl">
             {isArabic ? (
               <>
-                خدماتنا <span className="text-[#E5BF78]">القانونية المتخصصة</span>
+                الخدمات القانونية لمكتب{" "}
+                <span className="text-[#E5BF78]">المحامية منيرة عبد الله سبت</span>
               </>
             ) : (
               <>
-                Our Specialized <span className="text-[#E5BF78]">Legal Services</span>
+                Legal Services of{" "}
+                <span className="text-[#E5BF78]">Monira Abdullah Sabt Law Firm</span>
               </>
             )}
           </h2>
 
           <p className="text-base leading-[1.85] text-white/80 sm:text-lg">
             {isArabic
-              ? "نقدم منظومة متكاملة من الخدمات القانونية المصممة بعناية لتلبية احتياجات عملائنا وحماية حقوقهم في مختلف القطاعات."
-              : "We offer an integrated suite of legal services carefully tailored to meet our clients' needs and safeguard their rights across diverse sectors."}
+              ? "نقدم منظومة متكاملة من الخدمات القانونية والترافع أمام مختلف درجات التقاضي في إمارة أبوظبي ودولة الإمارات وفق أعلى معايير الدقة والمهنية."
+              : "We deliver a comprehensive range of legal services and courtroom advocacy across Abu Dhabi and the UAE with the highest standards of precision and professionalism."}
           </p>
         </div>
 
@@ -275,9 +200,7 @@ export default function ServicesSection() {
                   className="inline-flex items-center gap-2.5 text-sm font-semibold text-[#E5BF78] transition-all duration-300 group-hover:gap-3.5"
                 >
                   <span>{isArabic ? "تفاصيل الخدمة" : "Service Details"}</span>
-                  <span className="text-base">
-                    {isArabic ? "←" : "→"}
-                  </span>
+                  <span className="text-base">{isArabic ? "←" : "→"}</span>
                 </Link>
               </div>
             );
@@ -288,13 +211,15 @@ export default function ServicesSection() {
         <div className="mt-14 text-center">
           <Link
             href="/services"
-            className="group inline-flex items-center gap-3 rounded-xl border border-[#E5BF78] bg-[#E5BF78] px-8 py-4 text-sm font-bold text-[#070D1B] shadow-[0_8px_25px_rgba(229,191,120,0.22)] transition-all duration-300 hover:bg-transparent hover:text-[#E5BF78] sm:text-base"
+            className="group inline-flex min-w-[260px] items-center justify-center gap-3 rounded-full border border-[#E5BF78] bg-[#E5BF78] px-8 py-4 text-sm font-bold text-[#070D1B] shadow-[0_8px_25px_rgba(229,191,120,0.22)] transition-all duration-300 hover:bg-transparent hover:text-[#E5BF78] sm:text-base"
           >
             <span>
-              {isArabic ? "استعراض كافة الخدمات القانونية" : "View All Legal Services"}
+              {isArabic
+                ? "استعراض كافة الخدمات القانونية"
+                : "View All Legal Services"}
             </span>
             <span
-              className={`text-lg transition-transform duration-300 ${
+              className={`text-lg leading-none transition-transform duration-300 ${
                 isArabic
                   ? "group-hover:-translate-x-1"
                   : "group-hover:translate-x-1"

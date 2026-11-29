@@ -1,26 +1,30 @@
-
-
-
-
-
-
-
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Aref_Ruqaa, Tajawal, Playfair_Display } from "next/font/google";
 import "./globals.css";
+
 import { LanguageProvider } from "./context/LanguageContext";
 import Navbar from "./sction/navbar/navbar";
 import Footer from "./sction/footer/footer";
-import ShakeMotionWrapper from "./(website)/shake/ShakeMotionWrapper"; // عدّلي المسار حسب مكان الملف
+import GlobalAnimations from "./components/GlobalAnimations";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const arefRuqaa = Aref_Ruqaa({
+  subsets: ["arabic", "latin"],
+  weight: ["400", "700"],
+  variable: "--font-ruqaa",
+  display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const playfair = Playfair_Display({
   subsets: ["latin"],
+  variable: "--font-playfair",
+  display: "swap",
+});
+
+const tajawal = Tajawal({
+  subsets: ["arabic", "latin"],
+  weight: ["300", "400", "500", "700"],
+  variable: "--font-tajawal",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -38,18 +42,19 @@ export default function RootLayout({
     <html
       lang="ar"
       dir="rtl"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased overflow-x-hidden`}
+      className={`${arefRuqaa.variable} ${playfair.variable} ${tajawal.variable} h-full antialiased overflow-x-hidden`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col overflow-x-hidden bg-[#050914]">
+      <body className="min-h-full flex flex-col overflow-x-hidden bg-[#050914] font-sans">
         <LanguageProvider>
+          <GlobalAnimations />
+
           <Navbar />
-          <ShakeMotionWrapper>
-            <div className="min-h-full flex flex-col flex-1 overflow-x-hidden">
-              <main className="flex-1">{children}</main>
-              <Footer />
-            </div>
-          </ShakeMotionWrapper>
+
+          <div className="min-h-full flex flex-col flex-1 overflow-x-hidden">
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </div>
         </LanguageProvider>
       </body>
     </html>
