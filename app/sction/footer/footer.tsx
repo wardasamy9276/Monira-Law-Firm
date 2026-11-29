@@ -3,11 +3,19 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/app/context/LanguageContext";
 
 export default function Footer() {
   const { language } = useLanguage();
   const isArabic = language === "ar";
+
+  // Fix Next.js prerender date error
+  const [currentYear, setCurrentYear] = useState(2026);
+
+  useEffect(() => {
+    setCurrentYear(new Date().getFullYear());
+  }, []);
 
   const navLinks = [
     { ar: "الرئيسية", en: "Home", href: "/" },
@@ -224,8 +232,7 @@ export default function Footer() {
           style={{ borderColor: "rgba(169,135,82,0.3)" }}
         >
           <p className="text-sm text-[#A99B84] text-center leading-7">
-            © {new Date().getFullYear()} MONIRA LAW FIRM.
-            {" "}
+            © {currentYear} MONIRA LAW FIRM.{" "}
             {isArabic
               ? "جميع الحقوق محفوظة."
               : "All Rights Reserved."}
