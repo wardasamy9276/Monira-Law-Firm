@@ -161,65 +161,77 @@ export default function ServicesSection() {
 
         {/* شبكة بطاقات الخدمات */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-          {services.map((service) => {
+          {services.map((service, index) => {
             const content = isArabic ? service.ar : service.en;
 
             return (
+              // الإطار الخارجي: خلفية خافتة تمثل الحد الثابت + الخط الذهبي الدوّار فوقه
               <div
                 key={service.number}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-[#A98752]/30 bg-[#0B1425]/85 p-7 sm:p-8 transition-all duration-400 hover:-translate-y-1.5 hover:border-[#E5BF78]/75 hover:shadow-[0_18px_45px_rgba(0,0,0,0.45)]"
+                className="group relative flex overflow-hidden rounded-2xl bg-[#A98752]/25 p-[1.5px] transition-transform duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_45px_rgba(0,0,0,0.45)]"
               >
-                {/* خط ذهبي علوي يظهر عند الـ hover */}
-                <span className="absolute top-0 start-0 h-[2px] w-0 bg-gradient-to-r from-[#A98752] via-[#F2D28C] to-[#E5BF78] transition-all duration-500 group-hover:w-full" />
+                {/* الخط الذهبي الرفيع الدائر حول الكارت (لا يتوقف أبدًا) */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -inset-full animate-[spin_7s_linear_infinite]"
+                  style={{
+                    animationDelay: `-${index * 1.4}s`,
+                    background:
+                      "conic-gradient(from 0deg, transparent 0%, transparent 72%, #A98752 86%, #F2D28C 96%, #FFF0C2 100%)",
+                  }}
+                />
 
-                <div>
-                  {/* الأيقونة والرقم */}
-                  <div className="mb-6 flex items-center justify-between">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#E5BF78]/35 bg-[#E5BF78]/10 text-[#E5BF78] transition-all duration-300 group-hover:bg-[#E5BF78] group-hover:text-[#070D1B]">
-                      {service.icon}
+                {/* محتوى الكارت */}
+                <div className="relative flex flex-1 flex-col justify-between rounded-[calc(1rem-1.5px)] bg-[#0B1425] p-7 sm:p-8">
+                  <div>
+                    {/* الأيقونة والرقم */}
+                    <div className="mb-6 flex items-center justify-between">
+                      <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#E5BF78]/35 bg-[#E5BF78]/10 text-[#E5BF78] transition-all duration-300 group-hover:bg-[#E5BF78] group-hover:text-[#070D1B]">
+                        {service.icon}
+                      </div>
+
+                      <span className="text-2xl font-extrabold tracking-wider text-white/15 transition-colors duration-300 group-hover:text-[#E5BF78]/45">
+                        {service.number}
+                      </span>
                     </div>
 
-                    <span className="text-2xl font-extrabold tracking-wider text-white/15 transition-colors duration-300 group-hover:text-[#E5BF78]/45">
-                      {service.number}
-                    </span>
+                    {/* العنوان والوصف */}
+                    <h3 className="mb-3 text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#E5BF78] sm:text-2xl">
+                      {content.title}
+                    </h3>
+
+                    <p className="mb-7 text-sm leading-[1.85] text-white/75 sm:text-base">
+                      {content.description}
+                    </p>
                   </div>
 
-                  {/* العنوان والوصف */}
-                  <h3 className="mb-3 text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#E5BF78] sm:text-2xl">
-                    {content.title}
-                  </h3>
-
-                  <p className="mb-7 text-sm leading-[1.85] text-white/75 sm:text-base">
-                    {content.description}
-                  </p>
+                  {/* رابط التفاصيل */}
+                  <Link
+                    href="/services"
+                    className="inline-flex items-center gap-2.5 text-sm font-semibold text-[#E5BF78] transition-all duration-300 group-hover:gap-3.5"
+                  >
+                    <span>{isArabic ? "تفاصيل الخدمة" : "Service Details"}</span>
+                    <span className="text-base">{isArabic ? "←" : "→"}</span>
+                  </Link>
                 </div>
-
-                {/* رابط التفاصيل */}
-                <Link
-                  href="/services"
-                  className="inline-flex items-center gap-2.5 text-sm font-semibold text-[#E5BF78] transition-all duration-300 group-hover:gap-3.5"
-                >
-                  <span>{isArabic ? "تفاصيل الخدمة" : "Service Details"}</span>
-                  <span className="text-base">{isArabic ? "←" : "→"}</span>
-                </Link>
               </div>
             );
           })}
         </div>
 
-        {/* زر عرض جميع الخدمات */}
-        <div className="mt-14 text-center">
+        {/* زر عرض جميع الخدمات: بسيط وعلى قد الكلمة */}
+        <div className="mt-12 text-center">
           <Link
             href="/services"
-            className="group inline-flex min-w-[260px] items-center justify-center gap-3 rounded-full border border-[#E5BF78] bg-[#E5BF78] px-8 py-4 text-sm font-bold text-[#070D1B] shadow-[0_8px_25px_rgba(229,191,120,0.22)] transition-all duration-300 hover:bg-transparent hover:text-[#E5BF78] sm:text-base"
+            className="group inline-flex items-center gap-2 rounded-full border border-[#E5BF78]/60 px-5 py-2 text-sm font-semibold text-[#E5BF78] transition-all duration-300 hover:border-[#E5BF78] hover:bg-[#E5BF78] hover:text-[#070D1B]"
           >
             <span>
               {isArabic
-                ? "استعراض كافة الخدمات القانونية"
-                : "View All Legal Services"}
+                ? "استعراض كافة الخدمات"
+                : "View All Services"}
             </span>
             <span
-              className={`text-lg leading-none transition-transform duration-300 ${
+              className={`text-base leading-none transition-transform duration-300 ${
                 isArabic
                   ? "group-hover:-translate-x-1"
                   : "group-hover:translate-x-1"

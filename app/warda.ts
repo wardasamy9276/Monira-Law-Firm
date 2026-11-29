@@ -933,3 +933,42 @@
 //   );
 // }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// 33333333333333333333333333333333333333333333333333333333333333333333333333
+// {/* الإطار الخارجي للكارت */}
+// <div className="relative flex overflow-hidden rounded-2xl bg-[#A98752]/25 p-[1.5px]">
+
+//   {/* الخط الذهبي الدوّار */}
+//   <span
+//     aria-hidden="true"
+//     className="pointer-events-none absolute -inset-full animate-[spin_7s_linear_infinite]"
+//     style={{
+//       background:
+//         "conic-gradient(from 0deg, transparent 0%, transparent 72%, #A98752 86%, #F2D28C 96%, #FFF0C2 100%)",
+//     }}
+//   />
+
+//   {/* محتوى الكارت بخلفية صلبة تغطي الوسط */}
+//   <div className="relative flex-1 rounded-[calc(1rem-1.5px)] bg-[#0B1425]">
+//     {/* حطي هنا أي محتوى */}
+//   </div>
+// </div>

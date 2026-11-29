@@ -447,12 +447,12 @@ export default function Hero() {
                 </span>
               </Link>
 
-              <Link
+              {/* <Link
                 href="/about"
                 className="inline-flex w-full max-w-[300px] items-center justify-center gap-2.5 rounded-full border border-white/45 bg-[#070D1B]/55 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:w-auto sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
               >
                 <span>{isArabic ? "تعرف علينا" : "Discover More"}</span>
-              </Link>
+              </Link> */}
             </div>
 
             {/* Centered Slide Indicators */}
