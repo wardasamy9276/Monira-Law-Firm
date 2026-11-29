@@ -84,9 +84,13 @@ function formatHighlightedTitle(title: string, highlight: string) {
 
   return title.replace(
     highlight,
-    `<span class="mx-2 inline-block text-[#E5BF78] underline decoration-[#E5BF78]/50 decoration-2 underline-offset-8">${highlight}</span>`
+    `<span class="mx-1 inline-block text-[#E5BF78] underline decoration-[#E5BF78]/50 decoration-2 underline-offset-8 sm:mx-2">${highlight}</span>`
   );
 }
+
+// نفس كلاسات العنوان المتحرك والعنوان "الشبحي" الذي يحجز المساحة
+const animatedTitleClasses =
+  "col-start-1 row-start-1 text-xl font-extrabold leading-[1.4] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)] sm:text-3xl md:text-4xl lg:text-[52px]";
 
 export default function Hero() {
   const { language } = useLanguage();
@@ -166,7 +170,7 @@ export default function Hero() {
   return (
     <section
       dir={isArabic ? "rtl" : "ltr"}
-      className="relative min-h-[800px] h-[92vh] max-h-[1050px] w-full overflow-hidden bg-[#050914]"
+      className="relative min-h-[640px] w-full overflow-hidden bg-[#050914] sm:min-h-[760px] lg:h-[92vh] lg:max-h-[1050px]"
     >
       {/* شاشة الافتتاح المتحركة عند فتح الموقع أو عمل Refresh */}
       {showIntro && (
@@ -186,7 +190,7 @@ export default function Hero() {
         >
           {/* هالة ذهبية متحركة في الخلفية */}
           <div
-            className={`absolute h-[420px] w-[420px] rounded-full bg-[#E5BF78]/15 blur-[130px] transition-all duration-1000 ${
+            className={`absolute h-[320px] w-[320px] rounded-full bg-[#E5BF78]/15 blur-[110px] transition-all duration-1000 sm:h-[420px] sm:w-[420px] sm:blur-[130px] ${
               introStage === "enter"
                 ? "scale-110 opacity-100"
                 : "scale-75 opacity-0"
@@ -208,7 +212,7 @@ export default function Hero() {
           <div className="relative z-10 flex flex-col items-center px-6 text-center">
             {/* إطار صورة المحامية المتحرك */}
             <div
-              className={`relative mb-7 h-44 w-44 sm:h-52 sm:w-52 md:h-60 md:w-60 rounded-full p-[3px] bg-gradient-to-tr from-[#9e762c] via-[#E5BF78] to-[#fff0c2] shadow-[0_0_55px_rgba(229,191,120,0.35)] transition-all duration-1000 ease-out ${
+              className={`relative mb-6 h-32 w-32 rounded-full bg-gradient-to-tr from-[#9e762c] via-[#E5BF78] to-[#fff0c2] p-[3px] shadow-[0_0_55px_rgba(229,191,120,0.35)] transition-all duration-1000 ease-out sm:mb-7 sm:h-52 sm:w-52 md:h-60 md:w-60 ${
                 introStage === "enter"
                   ? "opacity-100 scale-100 translate-y-0 rotate-0"
                   : "opacity-0 scale-90 -translate-y-6"
@@ -238,10 +242,10 @@ export default function Hero() {
                   : "opacity-0 translate-y-4"
               }`}
             >
-              <p className="mb-2 text-xs font-semibold tracking-[3px] text-[#E5BF78] sm:text-sm">
+              <p className="mb-2 text-[11px] font-semibold tracking-[3px] text-[#E5BF78] sm:text-sm">
                 {isArabic ? "أهلاً بكم في" : "WELCOME TO"}
               </p>
-              <h2 className="text-2xl font-extrabold text-white sm:text-4xl md:text-5xl">
+              <h2 className="text-lg font-extrabold leading-snug text-white sm:text-4xl md:text-5xl">
                 {isArabic
                   ? "مكتب الأستاذة المحامية منيرة عبد الله سبت الحمادي"
                   : "Monira Abdullah Sabt Al Hammadi Law Firm"}
@@ -252,13 +256,13 @@ export default function Hero() {
             <div
               className={`my-4 h-[2px] bg-[#E5BF78] transition-all duration-1000 delay-300 ${
                 introStage === "enter"
-                  ? "w-36 sm:w-48 opacity-100"
+                  ? "w-28 sm:w-48 opacity-100"
                   : "w-0 opacity-0"
               }`}
             />
 
             <p
-              className={`text-sm text-white/75 sm:text-base transition-all duration-700 delay-300 ${
+              className={`text-xs text-white/75 transition-all duration-700 delay-300 sm:text-base ${
                 introStage === "enter"
                   ? "opacity-100 translate-y-0"
                   : "opacity-0 translate-y-3"
@@ -305,23 +309,16 @@ export default function Hero() {
       />
 
       {/* Centered Content */}
-      <div className="relative z-[4] flex min-h-[800px] h-full items-center justify-center text-center">
-        <div className="mx-auto w-full max-w-[1150px] px-6 sm:px-10 lg:px-16">
+      <div className="relative z-[4] flex min-h-[inherit] items-center justify-center py-24 text-center sm:py-28 lg:h-full">
+        <div className="mx-auto w-full max-w-[1150px] px-5 sm:px-10 lg:px-16">
           <div className="flex flex-col items-center">
-            {/* تايتل ثابت لا يتحرك باسم المكتب والمحامية */}
-            <div className="mb-5 flex flex-col items-center">
-              {/* <span className="mb-2.5 rounded-full border border-[#E5BF78]/40 bg-[#070D1B]/70 px-4 py-1 text-xs font-bold tracking-wide text-[#E5BF78] sm:text-sm">
-                {isArabic
-                  ? "مكتب الأستاذة المحامية والمستشارة القانونية"
-                  : "ATTORNEY AT LAW & LEGAL CONSULTANCY OFFICE"}
-              </span> */}
-              <h1 className="text-2xl font-extrabold leading-snug text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.95)] sm:text-3xl md:text-4xl lg:text-[44px]">
+            {/* ===== اسم المحامية: عنوان ثابت لا يتحرك أبدًا ===== */}
+            <div className="mb-5 flex flex-col items-center sm:mb-6">
+              <h1 className="text-lg font-extrabold leading-snug text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.95)] sm:text-2xl md:text-3xl lg:text-[40px]">
                 {isArabic ? (
                   <>
-                   مكتب الأستاذة المحامية{" "}
-                    <span className="text-[#E5BF78]">
-                      منيرة عبد الله سبت  
-                    </span>
+                    مكتب الأستاذة المحامية{" "}
+                    <span className="text-[#E5BF78]">منيرة عبد الله سبت</span>
                   </>
                 ) : (
                   <>
@@ -334,60 +331,106 @@ export default function Hero() {
               </h1>
             </div>
 
-            {/* Label المتحرك */}
-            <div
-              className={`mb-5 flex flex-col items-center gap-2.5 transition-all duration-700 ease-out ${
-                isLeaving
-                  ? "opacity-0 -translate-y-4"
-                  : "opacity-100 translate-y-0 delay-100"
-              }`}
-            >
-              <span className="h-[2px] w-16 bg-gradient-to-r from-transparent via-[#E5BF78] to-transparent" />
-              <p className="text-sm font-semibold tracking-[1.5px] text-[#E5BF78] drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)] sm:text-base md:text-lg">
-                {content.label}
-              </p>
+            {/* Label: كل السلايدات متراصة في نفس المكان لحجز أكبر ارتفاع */}
+            <div className="mb-4 flex flex-col items-center gap-2 sm:mb-5 sm:gap-2.5">
+              <span className="h-[2px] w-14 bg-gradient-to-r from-transparent via-[#E5BF78] to-transparent sm:w-16" />
+              <div className="grid">
+                {slides.map((slide, index) => {
+                  const text = isArabic ? slide.ar.label : slide.en.label;
+                  const isActive = index === activeSlide;
+
+                  return (
+                    <p
+                      key={`label-${index}`}
+                      aria-hidden={!isActive}
+                      className={`col-start-1 row-start-1 text-[11px] font-semibold tracking-[1px] text-[#E5BF78] drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)] transition-all duration-700 ease-out sm:text-sm sm:tracking-[1.5px] md:text-base ${
+                        isActive
+                          ? isLeaving
+                            ? "opacity-0 -translate-y-3"
+                            : "opacity-100 translate-y-0"
+                          : "invisible opacity-0"
+                      }`}
+                    >
+                      {text}
+                    </p>
+                  );
+                })}
+              </div>
             </div>
 
-            {/* Typewriter Title المتحرك */}
+            {/* Typewriter Title: عناوين شبحية تحجز الارتفاع + العنوان المتحرك فوقها */}
             <div
-              className={`mb-6 w-full transition-all duration-700 ease-out ${
-                isLeaving
-                  ? "opacity-0 translate-y-4"
-                  : "opacity-100 translate-y-0 delay-200"
+              className={`mb-5 w-full transition-opacity duration-700 ease-out sm:mb-6 ${
+                isLeaving ? "opacity-0" : "opacity-100"
               }`}
             >
-              <h2
-                key={`title-tw-${activeSlide}-${language}`}
-                className="text-3xl font-extrabold leading-[1.32] tracking-tight text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)] sm:text-4xl md:text-5xl lg:text-[60px]"
-              >
-                <Typewriter
-                  options={{
-                    strings: titleStrings,
-                    autoStart: true,
-                    loop: true,
-                    delay: 65,
-                    deleteSpeed: 40,
-                  }}
-                />
-              </h2>
+              <div className="grid">
+                {slides.map((slide, index) => {
+                  const slideContent = isArabic ? slide.ar : slide.en;
+
+                  return (
+                    <h2
+                      key={`ghost-${index}`}
+                      aria-hidden="true"
+                      className={`${animatedTitleClasses} invisible`}
+                      dangerouslySetInnerHTML={{
+                        __html: formatHighlightedTitle(
+                          slideContent.title,
+                          slideContent.highlight
+                        ),
+                      }}
+                    />
+                  );
+                })}
+
+                <h2
+                  key={`title-tw-${activeSlide}-${language}`}
+                  className={animatedTitleClasses}
+                >
+                  <Typewriter
+                    options={{
+                      strings: titleStrings,
+                      autoStart: true,
+                      loop: true,
+                      delay: 65,
+                      deleteSpeed: 40,
+                    }}
+                  />
+                </h2>
+              </div>
             </div>
 
-            {/* Description Paragraph المتحرك */}
-            <p
-              className={`mb-10 max-w-[840px] text-base font-normal leading-[1.85] text-white/95 drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] transition-all duration-700 ease-out sm:text-lg md:text-xl ${
-                isLeaving
-                  ? "opacity-0 translate-y-6"
-                  : "opacity-100 translate-y-0 delay-300"
-              }`}
-            >
-              {content.description}
-            </p>
+            {/* Description: كل الأوصاف متراصة لحجز أكبر ارتفاع */}
+            <div className="mb-8 grid max-w-[840px] sm:mb-10">
+              {slides.map((slide, index) => {
+                const text = isArabic
+                  ? slide.ar.description
+                  : slide.en.description;
+                const isActive = index === activeSlide;
+
+                return (
+                  <p
+                    key={`desc-${index}`}
+                    aria-hidden={!isActive}
+                    className={`col-start-1 row-start-1 text-sm font-normal leading-[1.9] text-white/95 drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)] transition-all duration-700 ease-out sm:text-base md:text-lg ${
+                      isActive
+                        ? isLeaving
+                          ? "opacity-0 translate-y-4"
+                          : "opacity-100 translate-y-0"
+                        : "invisible opacity-0"
+                    }`}
+                  >
+                    {text}
+                  </p>
+                );
+              })}
+            </div>
 
             {/* Centered Buttons */}
-            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
+            <div className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:gap-5">
               <Link
                 href="/contact"
-                className="group inline-flex min-w-[230px] items-center justify-center gap-3 rounded-full border border-[#E5BF78] bg-[#E5BF78] px-6 py-4 text-sm font-bold text-[#070D1B] shadow-[0_8px_25px_rgba(229,191,120,0.25)] transition-all duration-300 hover:bg-[#070D1B]/90 hover:text-[#E5BF78] sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
+                className="group inline-flex w-full max-w-[300px] items-center justify-center gap-3 rounded-full border border-[#E5BF78] bg-[#E5BF78] px-5 py-3 text-sm font-bold text-[#070D1B] shadow-[0_8px_25px_rgba(229,191,120,0.25)] transition-all duration-300 hover:bg-[#070D1B]/90 hover:text-[#E5BF78] sm:w-auto sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
               >
                 <span>
                   {isArabic ? "احجز استشارتك القانونية" : "Book a Consultation"}
@@ -406,14 +449,14 @@ export default function Hero() {
 
               <Link
                 href="/about"
-                className="inline-flex min-w-[230px] items-center justify-center gap-2.5 rounded-full border border-white/45 bg-[#070D1B]/55 px-6 py-4 text-sm font-semibold text-white transition-all duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
+                className="inline-flex w-full max-w-[300px] items-center justify-center gap-2.5 rounded-full border border-white/45 bg-[#070D1B]/55 px-5 py-3 text-sm font-semibold text-white transition-all duration-300 hover:border-[#E5BF78] hover:text-[#E5BF78] sm:w-auto sm:min-w-[260px] sm:px-7 sm:py-4 sm:text-base"
               >
                 <span>{isArabic ? "تعرف علينا" : "Discover More"}</span>
               </Link>
             </div>
 
             {/* Centered Slide Indicators */}
-            <div className="mt-14 flex items-center justify-center gap-3">
+            <div className="mt-8 flex items-center justify-center gap-3 sm:mt-12">
               {slides.map((slide, index) => (
                 <button
                   key={`${slide.image}-dot-${index}`}
@@ -422,8 +465,8 @@ export default function Hero() {
                   aria-label={`Go to slide ${index + 1}`}
                   className={`h-[4px] cursor-pointer transition-all duration-500 ${
                     activeSlide === index
-                      ? "w-16 bg-[#E5BF78]"
-                      : "w-8 bg-white/45 hover:bg-white"
+                      ? "w-12 bg-[#E5BF78] sm:w-16"
+                      : "w-6 bg-white/45 hover:bg-white sm:w-8"
                   }`}
                 />
               ))}
