@@ -109,7 +109,7 @@ export default function Footer() {
 
             <p className="text-[15px] leading-[2.3] text-[#C9BFAE] max-w-md">
               {isArabic
-                ? "مكتب المحامية منيرة عبد الله سبت الحمادي للمحاماة والاستشارات القانونية. خبرة قانونية تمتد لأكثر من اثنين وعشرين عامًا في المجالات التشريعية والقانونية."
+                ? "مكتب المحامية منيرة عبد الله سبت  للمحاماة والاستشارات القانونية. خبرة قانونية تمتد لأكثر من اثنين وعشرين عامًا في المجالات التشريعية والقانونية."
                 : "Monira Abdallah Sabt Al Hammadi Law Office for Advocacy and Legal Consultancy. Over 22 years of experience in legislative and legal fields."}
             </p>
 

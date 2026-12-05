@@ -68,7 +68,7 @@ export default function ProfileSpotlight() {
                   src={"/assets/img/Untitled13.jpg"}
                   alt={
                     isArabic
-                      ? "المحامية منيرة عبد الله سبت الحمادي"
+                      ? "المحامية منيرة عبد الله سبت "
                       : "Lawyer Monira Abdullah Sabt Al Hammadi"
                   }
                   fill
@@ -92,7 +92,7 @@ export default function ProfileSpotlight() {
                 </span>
                 <p className="mt-2 font-serif text-lg leading-relaxed text-white">
                   {isArabic
-                    ? "منيرة عبد الله سبت الحمادي"
+                    ? "منيرة عبد الله سبت "
                     : "Monira Abdullah Sabt Al Hammadi"}
                 </p>
               </div>

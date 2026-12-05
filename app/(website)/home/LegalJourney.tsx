@@ -125,7 +125,7 @@ export default function PracticeAreas() {
                   src={area.image}
                   alt={
                     isArabic
-                      ? "المحامية منيرة عبد الله سبت الحمادي"
+                      ? "المحامية منيرة عبد الله سبت "
                       : "Lawyer Monira Abdullah Sabt Al Hammadi"
                   }
                   fill

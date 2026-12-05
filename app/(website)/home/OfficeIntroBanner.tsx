@@ -92,7 +92,7 @@ export default function OfficeIntroBanner() {
         <div className="mx-auto max-w-3xl text-center">
           <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#B58B3A]">
             {isArabic
-              ? "مكتب المحامية منيرة الحمادي"
+              ? "مكتب المحامية منيرة "
               : "MONIRA AL HAMMADI LAW OFFICE"}
           </span>
 
@@ -164,7 +164,7 @@ export default function OfficeIntroBanner() {
               {activeTab === "office" && (
                 <p className="text-sm leading-8 text-white/70">
                   {isArabic
-                    ? "يُعد مكتب المحامية منيرة عبد الله سبت الحمادي للمحاماة والاستشارات القانونية، ومقره في الخالدية بأبوظبي، مؤسسة قانونية ذات سمعة طيبة في الأوساط العملية والقانونية، وتُعتبر من أشهر المؤسسات في إمارة أبوظبي في الفترة الأخيرة لما حققته من نجاحات في عدة قضايا شهيرة، خاصة في مجال القضايا الجزائية وقضايا الأموال والشركات."
+                    ? "يُعد مكتب المحامية منيرة عبد الله سبت  للمحاماة والاستشارات القانونية، ومقره في الخالدية بأبوظبي، مؤسسة قانونية ذات سمعة طيبة في الأوساط العملية والقانونية، وتُعتبر من أشهر المؤسسات في إمارة أبوظبي في الفترة الأخيرة لما حققته من نجاحات في عدة قضايا شهيرة، خاصة في مجال القضايا الجزائية وقضايا الأموال والشركات."
                     : "Monira Abdullah Sabt Al Hammadi Law Office for Advocacy and Legal Consultations, based in Al Khalidiya, Abu Dhabi, is a legal institution with a strong reputation in professional and legal circles. It has recently become one of the best-known firms in the Emirate of Abu Dhabi for its successes in several prominent cases, particularly in criminal cases and financial and corporate matters."}
                 </p>
               )}

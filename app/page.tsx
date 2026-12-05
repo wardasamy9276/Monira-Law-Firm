@@ -6,6 +6,7 @@ import TestimonialsSection from "./(website)/home/TestimonialsSection"
 import LegalJourney from "./(website)/home/LegalJourney"
 import ProfileSpotlight from "./(website)/home/ProfileSpotlight"
 import OfficeIntroBanner from "./(website)/home/OfficeIntroBanner"
+import  SpotlightTypography  from "./(website)/about/SpotlightTypography"
 export default function Home() {
   return (
 <>
@@ -18,6 +19,7 @@ export default function Home() {
 <OfficeIntroBanner />
 <LegalJourney />
 <ProfileSpotlight />
+ <SpotlightTypography />
 </>
   );
 }

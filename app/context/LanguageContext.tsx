@@ -16,7 +16,7 @@ type Language = "ar" | "en";
 export const translations = {
   ar: {
     officeName: "مكتب منيرة عبد الله للمحاماة والاستشارات القانونية",
-    lawyerName: "المحامية منيرة عبد الله سبت الحمادي",
+    lawyerName: "المحامية منيرة عبد الله سبت ",
     profession: "محامية ومستشارة قانونية",
     degree: "حاصلة على بكالوريوس القانون",
 

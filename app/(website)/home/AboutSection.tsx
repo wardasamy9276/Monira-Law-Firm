@@ -66,7 +66,7 @@ export default function AboutSection() {
                   src="/assets/img/Untitled.jpg"
                   alt={
                     isArabic
-                      ? "مكتب المحامية منيرة عبد الله سبت الحمادي"
+                      ? "مكتب المحامية منيرة عبد الله سبت "
                       : "Monira Abdullah Sabt Al Hammadi Law Firm"
                   }
                   fill
